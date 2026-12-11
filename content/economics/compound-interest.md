@@ -12,7 +12,11 @@ draft = true
 ## 数式
 
 $$
-FV = PV(1+r)^n
+単利 FV = PV(1+rn)
+$$
+
+$$
+複利 FV = PV(1+r)^n
 $$
 
 ## 記号
@@ -24,4 +28,4 @@ $$
 
 ## 実験
 
-ここにJavaScriptのシミュレーターを埋め込む予定。
+{{< compound-simulator >}}
