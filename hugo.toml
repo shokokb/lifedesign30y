@@ -1,3 +1,7 @@
 baseURL = 'https://shokokb.github.io/lifedesign30y/'
-languageCode = 'en-us'
+languageCode = "ja"
 title = 'My New Hugo Site'
+
+[params]
+  description = "サイトの簡単な説明文"
+  mainSections = ["posts"]
